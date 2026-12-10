@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+
+message: "If you reference or use this engineering handbook in professional practice, research, educational programs, or publications, please cite it using the preferred citation below."
+
+title: "Forward Deployed Engineer — The Complete Engineering Guide"
+
+authors:
+  - family-names: Malik
+    given-names: Sanjoy Kumar
+    website: "https://sanjoykumarmalik.com/"
+
+version: "1.0.0"
+
+url: "https://github.com/sanjoykumarmalik/forward-deployed-engineer-guide"
+
+abstract: >-
+  A comprehensive, practitioner-oriented Forward Deployed Engineering
+  handbook covering architectural principles, engineering capabilities,
+  execution frameworks, governance mechanisms, and operational practices
+  required to transform enterprise business opportunities into secure,
+  scalable, reliable, and governable AI-enabled production solutions.
+  The guide introduces an eight-stage Enterprise FDE Engagement Lifecycle
+  supported by seven evidence-driven governance gates, reference
+  architectures, engineering patterns, decision frameworks, operational
+  playbooks, reusable templates, and an integrated enterprise AI
+  engineering capstone. Published as an Open Knowledge Initiative.
+
+keywords:
+  - Forward Deployed Engineering
+  - Forward Deployed Engineer
+  - Engineering Handbook
+  - Enterprise FDE Engagement Lifecycle
+  - Enterprise AI Architecture
+  - Solution Architecture
+  - Generative AI
+  - Agentic AI
+  - Multi-Agent Systems
+  - Retrieval-Augmented Generation
+  - Model Context Protocol
+  - Context Engineering
+  - AI-Native Software Engineering
+  - Production Engineering
+  - Responsible AI
+  - AI Governance
+  - Reliability Engineering
+  - AI FinOps
+  - Business Value Realization
+  - Engineering Industrialization
+  - Open Knowledge Initiative
+
+preferred-citation:
+  type: manual
+  title: "Forward Deployed Engineer — The Complete Engineering Guide"
+  authors:
+    - family-names: Malik
+      given-names: Sanjoy Kumar
+  year: 2026
+  version: "1.0.0"
+  publisher:
+    name: "Self-published"
+  url: "https://github.com/sanjoykumarmalik/forward-deployed-engineer-guide"
