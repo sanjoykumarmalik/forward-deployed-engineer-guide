@@ -33,6 +33,13 @@ This guide is a comprehensive, practitioner-oriented **Forward Deployed Engineer
 
 The companion leadership initiative, [Forward Deployed Engineering — Practice & Delivery Model](https://github.com/sanjoykumarmalik/forward-deployed-engineering), addresses establishment and scaling of an FDE practice. This guide addresses the engineer's execution responsibility within an engagement. Organizational structures, pricing and commercial matters appear only where they affect field execution.
 
+---
+
+<p align="center"><a href="https://sanjoykumarmalik.substack.com/subscribe" target="_blank"><img src="https://raw.githubusercontent.com/sanjoykumarmalik/the-boardroom-ai-handbook/main/book/images/subscribe-to-substack.png" width="418" alt="Agentic AI Engineering"/></a></p>
+<p align="center"><a href="https://sanjoykumarmalik.substack.com/subscribe" target="_blank">Subscribe to Agentic AI Engineering Publication</a></p>
+
+---
+
 ### Who should use this guide?
 
 | Audience | Expected outcome |
