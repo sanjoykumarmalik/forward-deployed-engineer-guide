@@ -1527,6 +1527,36 @@ This traceability enables:
 
 > **The defining capability of a Forward Deployed Engineer is the ability to transform customer ambiguity into a defensible architecture, working production-oriented software, measurable business outcomes and sustainable customer ownership. Every engagement should also improve the organization's ability to deliver the next one.**
 
+---
+## Open Knowledge Initiative
+
+*Forward Deployed Engineer: The Complete Engineering Guide* is an open knowledge initiative. Its goal is to help engineers turn ambiguous enterprise problems into secure, reliable, and governable production AI solutions that deliver measurable business value, from customer discovery through to operational ownership.
+
+### Open Access
+
+This book is free for everyone.
+
+- No registration, subscription, or membership is required.
+- There is no paywall of any kind.
+- It is open to technology professionals anywhere in the world.
+- Readers are encouraged to share what they learn and engage with the community.
+
+### Content Development Philosophy
+
+The guide follows a human-led, AI-assisted approach to knowledge engineering. It draws on enterprise architecture principles, technology leadership experience, structured research, and scenario-based learning grounded in real practice.
+
+Generative AI speeds up the work of synthesizing knowledge, exploring concepts, drafting content, and refining the writing. Human judgment stays in charge of the substance: the engagement lifecycle and governance gates, the architectural guidance, the learning outcomes, the exercises, and whether the guidance holds up in an enterprise setting.
+
+The initiative is curated and maintained by **Sanjoy Kumar Malik**.
+
+### Continuous Improvement
+
+This guide is a living knowledge repository. It is kept current with a commitment to technical accuracy, enterprise relevance, and practical value. The field of AI engineering changes quickly, so the patterns, tools, and practices described here are revisited as it matures.
+
+The material is meant for professional development and education. Readers should evaluate the concepts, frameworks, and recommendations critically, apply their own professional judgment, and adapt them to their own organizational and business contexts. The guide is technology-neutral at the decision level and uses AWS for its illustrative implementations. Sample workloads, metrics, thresholds, and budgets are illustrative, not benchmarks. Service capabilities, quotas, regional availability, and prices should be checked against current documentation before anything is implemented.
+
+Feedback makes the guide better. Suggestions, constructive criticism, and alternative perspectives are all welcome, and they help improve its quality, depth, and practical relevance.
+
 ## Community & Knowledge Navigation
 
 Engage with the Forward Deployed Engineering community, explore complementary knowledge resources, exchange practical engineering experiences and contribute to the continuous evolution of this guide.
