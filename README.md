@@ -1550,7 +1550,7 @@ This book is free for everyone.
 
 ### Content Development Philosophy
 
-The guide follows a human-led, AI-assisted approach to knowledge engineering. It draws on enterprise architecture principles, technology leadership experience, structured research, and scenario-based learning grounded in real practice.
+The guide follows a human-led, AI-generated approach to knowledge development. It draws on enterprise architecture principles, technology leadership experience, structured research, and scenario-based learning grounded in real practice.
 
 Generative AI speeds up the work of synthesizing knowledge, exploring concepts, drafting content, and refining the writing. Human judgment stays in charge of the substance: the engagement lifecycle and governance gates, the architectural guidance, the learning outcomes, the exercises, and whether the guidance holds up in an enterprise setting.
 
