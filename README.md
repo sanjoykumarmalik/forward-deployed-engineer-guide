@@ -1535,6 +1535,18 @@ This traceability enables:
 > **The defining capability of a Forward Deployed Engineer is the ability to transform customer ambiguity into a defensible architecture, working production-oriented software, measurable business outcomes and sustainable customer ownership. Every engagement should also improve the organization's ability to deliver the next one.**
 
 ---
+## Disclaimer
+
+This guide, including its frameworks, engagement lifecycle, governance gates, architectural patterns, templates, scenarios, and implementation examples, is provided “as is,” without warranty of any kind, for educational and informational purposes only.
+
+This guide was developed using generative AI under human direction and may contain inaccuracies, omissions, or outdated information. All recommendations require independent assessment, validation, and adaptation to the specific customer environment, business context, and applicable regulatory requirements.
+
+Readers are responsible for obtaining necessary approvals, protecting confidential information, ensuring security and compliance, managing associated costs, and validating all implementations before production deployment.
+
+To the maximum extent permitted by applicable law, the curator, maintainer, and contributors accept no liability for losses, damages, security incidents, operational disruptions, unintended AI actions, or other consequences arising from the use of or reliance on this guide.
+
+Use these materials at your own risk and exercise independent professional judgment.
+
 ## Open Knowledge Initiative
 
 *Forward Deployed Engineer: The Complete Engineering Guide* is an open knowledge initiative. Its goal is to help engineers turn ambiguous enterprise problems into secure, reliable, and governable production AI solutions that deliver measurable business value, from customer discovery through to operational ownership.
@@ -1582,14 +1594,6 @@ Engage with the Forward Deployed Engineering community, explore complementary kn
 **Share** this Open Knowledge Initiative with your professional network.
 
 Every constructive contribution helps strengthen the collective knowledge, engineering capabilities and professional maturity of the Forward Deployed Engineering community.
-
----
-
-## About the Author
-
-**Sanjoy Kumar Malik** — Senior Technology & Architecture Leader; TOGAF 10 Certified Enterprise Architecture Practitioner; AWS Certified Solutions Architect – Professional; creator of the 28-Category AI Architecture Decision Framework (28-CAADF).
-
-[GitHub Profile](https://github.com/sanjoykumarmalik) · [Personal Website](https://sanjoykumarmalik.com/) · [LinkedIn Profile](https://www.linkedin.com/in/sanjoykumarmalik/)
 
 ---
 
